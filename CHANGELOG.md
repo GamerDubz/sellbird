@@ -7,6 +7,14 @@ minor versions can still change behaviour.
 
 ## [Unreleased]
 
+### Added
+
+- **Agent skills plugin marketplace.** `.agents/plugins/marketplace.json` and
+  `.claude-plugin/marketplace.json` list a Sellbird plugin under
+  `plugins/sellbird/` (Claude Code and Codex manifests, bundled `.mcp.json`
+  matching `sellbird connect`, and skills for setup, approvals and campaigns).
+  See the README "Agent plugin" section.
+
 ### Fixed
 
 - **An SMTP inbox that can't log in to IMAP holds sending instead of reading
